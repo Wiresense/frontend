@@ -3,4 +3,4 @@
 :HL["/frontend/pr-preview/pr-129/_next/static/chunks/242yqzp107_ni.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"e_nsCPsm-49mQjSvLD4nA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"I-T3UA4L8bteZhRzdkc3y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
